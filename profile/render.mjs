@@ -41,7 +41,7 @@ function mix(a,b,t){const rgb=h=>h.slice(1).match(/../g).map(x=>parseInt(x,16));
 function streaks(days){let run=[],best=[],current=[];for(const d of [...days].sort((a,b)=>a.date.localeCompare(b.date))){if(d.count>0){if(run.length&&ts(d.date)-ts(run.at(-1).date)!==dayMs)run=[];run.push(d);if(run.length>best.length)best=[...run];}else{if(d.date===data.asOf)current=[...run];run=[];}}if(run.length)current=run;else if(!days.some(d=>d.date===data.asOf&&d.count===0))current=[];return {best,current};}
 const range=arr=>arr.length?`${arr[0].date} to ${arr.at(-1).date}`:'No active dates';
 const languageColors=['#E1141A','#F08A80','#9A0B10','#D49B73','#A16A91','#8079A6','#8A807B'];
-const src = data.languages.filter(
+function proportions(){const src = data.languages.filter(
     l => l.bytes > 0 &&
     !['HTML', 'CSS', 'Makefile'].includes(l.name)
 ).sort((a,b)=>b.bytes-a.bytes||a.name.localeCompare(b.name));if(src.length>6){src.splice(5,src.length-5,{name:'Other',bytes:src.slice(5).reduce((s,l)=>s+l.bytes,0)});}const total=src.reduce((s,l)=>s+l.bytes,0);if(!total)return [];const a=src.map((l,i)=>({...l,i,exact:100*l.bytes/total,n:Math.floor(100*l.bytes/total),color:languageColors[i]}));let left=100-a.reduce((s,l)=>s+l.n,0);for(const l of [...a].sort((a,b)=>(b.exact-b.n)-(a.exact-a.n)||a.i-b.i).slice(0,left))l.n++;return a;}
