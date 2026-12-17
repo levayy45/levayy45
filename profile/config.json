@@ -1,0 +1,160 @@
+{
+  "username": "levayy45",
+  "name": "TALAL",
+  "role": "Python backend developer | Building real-time web games",
+  "location": "Morocco",
+  "photo": "me.jpg",
+  "about": [
+    {
+      "date": "2026-12-17",
+      "message": "build: real-time multiplayer web platforms"
+    },
+    {
+      "date": "2026-01-03",
+      "message": "focus: Python and backend development"
+    },
+    {
+      "date": "2025",
+      "message": "learn: low-level programming and algorithms"
+    },
+    {
+      "date": "2024",
+      "message": "init: software engineering journey"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Django",
+      "icon": "django"
+    },
+    {
+      "name": "C",
+      "icon": "c"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS",
+      "icon": "css"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    },
+    {
+      "name": "Linux",
+      "icon": "linux"
+    },
+    {
+      "name": "Figma",
+      "icon": "figma"
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel"
+    },
+    {
+      "name": "Cloudflare",
+      "icon": "cloudflare"
+    },
+    {
+      "name": "VS Code",
+      "icon": "visualstudiocode"
+    }
+  ],
+  "projects": [
+    {
+      "name": "LevChess",
+      "url": "https://levchess.app",
+      "description": "Competitive chess platform with secure accounts and multiplayer gameplay.",
+      "language": "Python",
+      "tags": [
+        "Django",
+        "Next.js",
+        "Chess"
+      ]
+    },
+    {
+      "name": "TurboTyping",
+      "url": "https://turbotyping.online",
+      "description": "A typing race game with car cosmetics and competitive multiplayer.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "Django",
+        "Game"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/levayy45"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/talal-zidini-11837b2bb"
+    },
+    {
+      "name": "Email",
+      "icon": "mail",
+      "url": "mailto:talalzidini463@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}

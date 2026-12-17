@@ -1,0 +1,19 @@
+{
+  "name": "animated-github-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "node profile/preview.mjs",
+    "check": "node profile/check.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.2.6",
+    "sharp": "0.34.1",
+    "simple-icons": "14.15.0",
+    "subset-font": "2.9.0"
+  }
+}
