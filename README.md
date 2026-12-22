@@ -39,7 +39,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img src="profile/cards/streak-light.svg" alt="Contribution calendar; total 729, current streak 9, longest streak 44" width="100%">
+  <img src="profile/cards/streak-light.svg" alt="Contribution calendar; total 729, current streak 0, longest streak 44" width="100%">
 </picture>
 </p>
 
